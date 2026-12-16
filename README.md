@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey there, I'm Luka! 👋
 
-<!--
-**LukaBerginc/LukaBerginc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Status](https://img.shields.io/badge/Status-Junior_Developer-brightgreen)
+![Focus](https://img.shields.io/badge/Focus-Java-orange)
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm a **3rd/4th-year Computer Science high school student** passionate about building software and learning how things work under the hood.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tech & Skills
+- **Main language:** Java ☕
+- **Currently exploring:** Git, GitHub & open-source collaboration 🚀
+
+### ⚡ Outside of Coding
+- 🏀 **Sports:** Staying active and competitive
+- 🎧 **Music:** Always listening to good tracks while coding
+
+### 📫 Connect with me
+- GitHub: [@LukaBerginc](https://github.com/LukaBerginc)
