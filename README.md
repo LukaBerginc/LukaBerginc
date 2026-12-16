@@ -10,8 +10,9 @@ Welcome to my GitHub profile! I'm a **3rd/4th-year Computer Science high school 
 - **Currently exploring:** Git, GitHub & open-source collaboration 🚀
 
 ### ⚡ Outside of Coding
-- 🏀 **Sports:** Staying active and competitive
-- 🎧 **Music:** Always listening to good tracks while coding
+- **🏍️ Motorcycles & Garage Projects:** Riding and working on bikes in my free time. Currently doing a winter rebuild project on an **Tomos apn 6** (fixing, maintaining, and getting it ready for the road).
+- **🎸 Music:** Playing guitar and always listening to good tracks while coding or wrenching in the garage.
+- **🏀 Sports:** Staying active and competitive.
 
 ### 📫 Connect with me
 - GitHub: [@LukaBerginc](https://github.com/LukaBerginc)
